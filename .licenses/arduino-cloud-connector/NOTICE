@@ -679,7 +679,7 @@ Public License instead of this License.  But first, please read
 <https://www.gnu.org/licenses/why-not-lgpl.html>.
 
 *****
-github.com/eclipse/paho.mqtt.golang@v1.5.1
+github.com/eclipse/paho.mqtt.golang@v1.5.2
 
 Eclipse Public License - v 2.0 (EPL-2.0)
 
@@ -1057,7 +1057,7 @@ possession, or use, and re-export of encryption software, to see if this is
 permitted.
 
 *****
-github.com/eclipse/paho.mqtt.golang/packets@v1.5.1
+github.com/eclipse/paho.mqtt.golang/packets@v1.5.2
 
 Eclipse Public License - v 2.0 (EPL-2.0)
 
