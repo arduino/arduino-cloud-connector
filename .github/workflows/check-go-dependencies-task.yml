@@ -70,7 +70,7 @@ jobs:
 
       # This is required to allow licensee/setup-licensed to install Licensed via Ruby gem.
       - name: Install Ruby
-        uses: ruby/setup-ruby@v1.338.0
+        uses: ruby/setup-ruby@v1.344.0
         with:
           ruby-version: ruby # Install latest version
 
@@ -81,7 +81,7 @@ jobs:
           version: 5.x
 
       - name: Install Go
-        uses: actions/setup-go@v7.0.0
+        uses: actions/setup-go@v7.1.0
         with:
           go-version-file: go.mod
 
@@ -132,7 +132,7 @@ jobs:
 
       # This is required to allow licensee/setup-licensed to install Licensed via Ruby gem.
       - name: Install Ruby
-        uses: ruby/setup-ruby@v1.338.0
+        uses: ruby/setup-ruby@v1.344.0
         with:
           ruby-version: ruby # Install latest version
 
@@ -143,7 +143,7 @@ jobs:
           version: 5.x
 
       - name: Install Go
-        uses: actions/setup-go@v7.0.0
+        uses: actions/setup-go@v7.1.0
         with:
           go-version-file: go.mod
 
