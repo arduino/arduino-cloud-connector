@@ -4,7 +4,7 @@ go 1.26.4
 
 require (
 	github.com/arduino/arduino-cloud-connector v0.0.0
-	github.com/eclipse/paho.mqtt.golang v1.5.1
+	github.com/eclipse/paho.mqtt.golang v1.5.2
 	github.com/mochi-mqtt/server/v2 v2.7.9
 	golang.org/x/crypto v0.55.0
 	gopkg.in/yaml.v3 v3.0.1

@@ -1,12 +1,12 @@
 ---
 name: github.com/eclipse/paho.mqtt.golang/packets
-version: v1.5.1
+version: v1.5.2
 type: go
 summary:
 homepage: https://pkg.go.dev/github.com/eclipse/paho.mqtt.golang/packets
 license: epl-2.0
 licenses:
-- sources: paho.mqtt.golang@v1.5.1/LICENSE
+- sources: paho.mqtt.golang@v1.5.2/LICENSE
   text: |
     Eclipse Public License - v 2.0 (EPL-2.0)
 
