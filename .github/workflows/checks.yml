@@ -23,7 +23,7 @@ jobs:
         with:
           go-version-file: go.mod
 
-      - uses: golangci/golangci-lint-action@v9.3.0
+      - uses: golangci/golangci-lint-action@v10.0.0
         with:
           version: v2.11.4
           args: --timeout 300s
@@ -37,7 +37,7 @@ jobs:
       # the rule that matters lives there: a default-deny depguard that stops
       # the harness importing the daemon's packages instead of reimplementing
       # the wire formats it checks. An unlinted harness is an unenforced rule.
-      - uses: golangci/golangci-lint-action@v9.3.0
+      - uses: golangci/golangci-lint-action@v10.0.0
         with:
           version: v2.11.4
           args: --timeout 300s
